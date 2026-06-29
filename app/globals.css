@@ -1,0 +1,57 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #ff7568;
+  --color-primary-dark: #e95f53;
+  --color-mint: #ddf7ec;
+  --color-mint-strong: #4faaa3;
+  --color-warning-bg: #fff1cc;
+  --color-warning-text: #b84a35;
+  --color-text-main: #252a33;
+  --color-text-sub: #52677a;
+  --color-bg: #faf7f3;
+  --color-card: #ffffff;
+  --color-border: #e8e2dc;
+  background: var(--color-bg);
+  color: var(--color-text-main);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 400;
+  background:
+    radial-gradient(circle at top left, rgba(221, 247, 236, 0.9), transparent 34rem),
+    linear-gradient(180deg, var(--color-bg) 0%, #f6f3ef 100%);
+  color: var(--color-text-main);
+  letter-spacing: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  font-synthesis-weight: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+input,
+textarea {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+textarea {
+  resize: vertical;
+}
